@@ -9,15 +9,11 @@
 <meta property="og:title" content="Luciano P. França">
 <meta property="og:description" content="Links de Luciano P. França.">
 <meta property="og:url" content="https://luciano.id/">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme:dark)">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16'/%3E%3Cpath d='M12 9v14h9' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#171717;--muted:#666;--line:#eaeaea;--hover:#fafafa;--focus:#006bff}
-@media(prefers-color-scheme:dark){:root{--bg:#000;--fg:#ededed;--muted:#a1a1a1;--line:#2e2e2e;--hover:#111;--focus:#47a8ff}}
+@font-face{font-family:Geist;src:url('geist.woff2') format('woff2');font-style:normal;font-weight:400 600;font-display:swap}
+:root{color-scheme:dark;--bg:#000;--fg:#ededed;--muted:#a1a1a1;--line:#2e2e2e;--hover:#111;--focus:var(--fg)}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--fg);font:400 16px/1.5 Geist,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 main{max-width:960px;margin:0 auto;padding:clamp(56px,11vw,136px) 24px 72px;display:grid;grid-template-columns:minmax(0,400px) minmax(0,380px);justify-content:space-between;align-items:center;gap:56px}
@@ -25,7 +21,7 @@ canvas{display:block;width:100%;aspect-ratio:7/9;touch-action:pan-y;cursor:cross
 .off canvas{display:none}
 @media(max-width:680px){main{grid-template-columns:minmax(0,448px);justify-content:center}canvas{max-width:320px;margin:0 auto}}
 h1{font-size:32px;line-height:40px;font-weight:600;letter-spacing:-.04em}
-p{color:var(--muted);margin:4px 0 32px}
+h1 + ul{margin-top:24px}
 ul{list-style:none;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 li+li{border-top:1px solid var(--line)}
 a{display:flex;align-items:center;gap:12px;min-height:64px;padding:0 20px;color:inherit;text-decoration:none;transition:background .15s}
@@ -34,20 +30,40 @@ a:focus-visible{outline:2px solid var(--focus);outline-offset:-2px;border-radius
 svg{flex:none;width:18px;height:18px;fill:currentColor}
 strong{font-weight:500}
 span{margin-left:auto;color:var(--muted);font-size:14px}
+
+#arte{position:relative;width:100%;aspect-ratio:7/9;isolation:isolate}
+#arte canvas,#arte video,#arte picture,#arte img{position:absolute;inset:0;display:block;width:100%;height:100%;transition:opacity .23s}
+#arte video{pointer-events:none;opacity:0}
+#arte canvas{opacity:0}
+#arte.pronto video,#arte.interativo canvas{opacity:1}
+#arte.pronto picture,#arte.interativo picture,#arte.interativo video{opacity:0}
+#controle{position:absolute;bottom:-12px;right:-8px;display:grid;place-items:center;border:0;color:var(--muted);background:var(--bg);width:40px;height:40px;border-radius:50%;cursor:pointer}
+#controle:hover{background:var(--hover);color:var(--fg)}
+#controle:focus-visible{outline:2px solid var(--focus)}
+#controle[hidden]{display:none}
+#controle svg{width:16px;height:16px}
+@media(max-width:680px){#arte{max-width:320px;margin:auto}}
+@media(prefers-reduced-motion:reduce){#arte *{transition:none!important}}
 </style>
 </head>
 <body>
 <main>
 <section>
 <h1>Luciano P. França</h1>
-<p>@lucianopf</p>
 <ul>
 <li><a rel="me" data-p="whorl" href="https://github.com/lucianopf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><strong>GitHub</strong><span>lucianopf</span></a></li>
 <li><a rel="me" data-p="left" href="https://www.linkedin.com/in/lucianopf/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><strong>LinkedIn</strong><span>lucianopf</span></a></li>
 <li><a rel="me" data-p="double" href="https://x.com/lucianopf90"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><strong>X</strong><span>lucianopf90</span></a></li>
 </ul>
 </section>
+<div id="arte">
+<picture aria-hidden="true">
+  <img src="luciano-escuro.webp" alt="" width="616" height="792">
+</picture>
+<video muted playsinline loop preload="none" width="616" height="792" aria-hidden="true"></video>
 <canvas id="d" aria-hidden="true"></canvas>
+<button type="button" id="controle" hidden aria-label="Pausar animação"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h3v12H4zM9 2h3v12H9z"/></svg></button>
+</div>
 </main>
 <noscript><style>canvas{display:none}</style></noscript>
 <script>
@@ -55,7 +71,7 @@ span{margin-left:auto;color:var(--muted);font-size:14px}
 // e o desenho cresce a partir de poucas sementes. Cada rede tem seu próprio tipo de digital.
 (()=>{
 const cv=document.getElementById('d'),cx=cv.getContext('2d');if(!cx)return;
-const W=168,H=216,R=6,K=13,N=48,WL=7.4,calm=matchMedia('(prefers-reduced-motion:reduce)'),dark=matchMedia('(prefers-color-scheme:dark)');
+const W=168,H=216,R=6,K=13,N=48,WL=7.4,calm=matchMedia('(prefers-reduced-motion:reduce)');
 let seed=0;for(const c of 'lucianopf')seed=(seed*31+c.charCodeAt(0))>>>0;
 const rnd=()=>{seed=(seed+0x6D2B79F5)>>>0;let t=seed;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296};
 // ruído suave, para a borda irregular e a pressão da tinta
@@ -84,7 +100,7 @@ const step=()=>{for(const i of inside){const f=kernels[dir[i]];let s=0;
     b[i]=s>3?1:s<-3?-1:s*(27+s*s)/(27+9*s*s)}
   const t=a;a=b;b=t};
 const draw=S=>{const w=W*S,h=H*S;if(cv.width!==w){cv.width=w;cv.height=h}
-  const im=cx.createImageData(w,h),px=new Uint32Array(im.data.buffer),c=dark.matches?0xEDEDED:0x171717;
+  const im=cx.createImageData(w,h),px=new Uint32Array(im.data.buffer),c=0xffffff;
   for(let y=0;y<h;y++){const fy=Math.min(H-1.001,y/S),j=fy|0,v=fy-j;
     for(let x=0;x<w;x++){const fx=Math.min(W-1.001,x/S),i=j*W+(fx|0),u=fx-(fx|0);
       const m=(mask[i]*(1-u)+mask[i+1]*u)*(1-v)+(mask[i+W]*(1-u)+mask[i+W+1]*u)*v;if(m<=0)continue;
@@ -96,12 +112,52 @@ const wake=n=>{left=Math.max(left,n);if(calm.matches){while(left-->0)step();left
 const show=n=>{if(dir===fields[n])return;dir=fields[n];for(const i of inside)a[i]=a[i]*.35+(rnd()-.5)*.25;pace=2;wake(36)};
 document.querySelectorAll('a[data-p]').forEach(l=>{const on=()=>show(l.dataset.p),off=()=>show('right');
   l.addEventListener('pointerenter',on);l.addEventListener('focus',on);l.addEventListener('pointerleave',off);l.addEventListener('blur',off)});
-const rub=e=>{const r=cv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*W,y=(e.clientY-r.top)/r.height*H,q=14;
+const rub=e=>{if(calm.matches || !cv.parentElement.classList.contains('interativo'))return;const r=cv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*W,y=(e.clientY-r.top)/r.height*H,q=14;
   for(let j=Math.max(0,y-q|0);j<Math.min(H,y+q);j++)for(let i=Math.max(0,x-q|0);i<Math.min(W,x+q);i++){const d=Math.hypot(i-x,j-y)/q;if(d<1)a[j*W+i]*=d<.8?0:(d-.8)*5}
   pace=5;wake(26)};
-if(!calm.matches){cv.addEventListener('pointermove',rub);cv.addEventListener('pointerdown',rub)}
-dark.addEventListener('change',()=>draw(5));document.addEventListener('visibilitychange',()=>{if(!document.hidden&&left>0&&!raf)raf=requestAnimationFrame(loop)});
+{cv.addEventListener('pointermove',rub);cv.addEventListener('pointerdown',rub)}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&left>0&&!raf)raf=requestAnimationFrame(loop)});
 plant(W*.47,H*.44,26,14);wake(70);
+})();
+</script>
+
+<script>
+(()=>{
+ const box=document.querySelector('#arte'), video=box.querySelector('video');
+ const btn=box.querySelector('button'), cv=box.querySelector('canvas');
+ const calm=matchMedia('(prefers-reduced-motion: reduce)');
+ const links=document.querySelectorAll('a[data-p]');
+ let paused=false, inside=false, active=false, visible=true;
+ function label(){
+   const text=paused?'Reproduzir animação':'Pausar animação';
+   btn.setAttribute('aria-label',text);btn.title=text;
+   btn.querySelector('path').setAttribute('d',paused?'M4 2L14 8 4 14Z':'M4 2h3v12H4zM9 2h3v12H9z');
+ }
+ function update(){
+   const interacting=!paused&&(inside||Array.from(links).some(a=>a.matches(':hover,:focus')));
+   box.classList.toggle('interativo',interacting);
+   active=!calm.matches&&!paused&&!interacting&&visible&&!document.hidden;
+   if(!active){video.pause();return}
+   const file='luciano-escuro.mp4';
+   if(!video.hasAttribute('src')){video.src=file;video.muted=true}
+   video.play().catch(e=>{if(e.name==='NotAllowedError'&&active){paused=true;label()}});
+ }
+ function reset(){
+   box.classList.remove('pronto');
+   paused=false;btn.hidden=calm.matches;label();
+   if(calm.matches){video.removeAttribute('src');video.load()}
+   update();
+ }
+ video.addEventListener('playing',()=>box.classList.add('pronto'));
+ video.addEventListener('error',()=>{box.classList.remove('pronto');btn.hidden=true});
+ btn.onclick=()=>{paused=!paused;label();update()};
+ for(const a of links)for(const name of ['pointerenter','pointerleave','focus','blur'])a.addEventListener(name,()=>requestAnimationFrame(update));
+ cv.addEventListener('pointermove',e=>{if(!inside && e.pointerType==='mouse'){inside=true;update()}});
+ cv.addEventListener('pointerdown',()=>{inside=true;update()});
+ cv.addEventListener('pointerleave',()=>{inside=false;update()});
+ document.addEventListener('visibilitychange',update);
+ if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;update()}).observe(box);
+ calm.addEventListener('change',reset);reset();
 })();
 </script>
 </body>
